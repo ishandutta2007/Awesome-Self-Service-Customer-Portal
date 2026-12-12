@@ -54,90 +54,90 @@ The global **Customer Self-Service Software** market is estimated at **$25.8B–
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation platform for automating customer portal workflows such as AI-assisted ticket deflection, CRM sync, and satisfaction (CSAT) follow-ups.
 
-- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub_Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   Self-hosted monitoring tool with clean, customizable public status pages so customers can check service availability before submitting support tickets.
 
-- **[Docusaurus](https://github.com/facebook/docusaurus)** [![GitHub Stars](https://img.shields.io/github/stars/facebook/docusaurus?style=social&color=white)](https://github.com/facebook/docusaurus/stargazers)  
+- **[Docusaurus](https://github.com/facebook/docusaurus)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/docusaurus?style=social&color=white)](https://github.com/facebook/docusaurus/stargazers)  
   Meta's open-source static site generator widely used to build fast, searchable, versioned customer documentation portals and self-service help centers.
 
-- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub Stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
+- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub_Stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
   Open-source scheduling infrastructure for embedding self-service customer onboarding calls, support consultations, and CSM booking links inside client portals.
 
-- **[Discourse](https://github.com/discourse/discourse)** [![GitHub Stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub_Stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
   Industry-standard open-source community forum and Q&A platform powering self-service peer-to-peer customer support communities with solved-answer badges.
 
-- **[Outline](https://github.com/outline/outline)** [![GitHub Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Fast, collaborative open-source knowledge base supporting public-facing documentation collections, instant search, and custom domains for customer help centers.
 
-- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   Leading open-source omnichannel customer engagement platform featuring a built-in Help Center portal, live chat widget, email/WhatsApp inbox, and AI bot integrations.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open data platform for rapidly building custom B2B client portals with granular role-based permissions over existing SQL databases.
 
-- **[Wiki.js](https://github.com/Requarks/wiki)** [![GitHub Stars](https://img.shields.io/github/stars/Requarks/wiki?style=social&color=white)](https://github.com/Requarks/wiki/stargazers)  
+- **[Wiki.js](https://github.com/Requarks/wiki)** [![GitHub_Stars](https://img.shields.io/github/stars/Requarks/wiki?style=social&color=white)](https://github.com/Requarks/wiki/stargazers)  
   Modern, extensible open-source documentation and knowledge base engine supporting Markdown, Git sync, multilingual articles, and granular guest/customer permissions.
 
-- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
+- **[Budibase](https://github.com/Budibase/budibase)** [![GitHub_Stars](https://img.shields.io/github/stars/Budibase/budibase?style=social&color=white)](https://github.com/Budibase/budibase/stargazers)  
   Low-code open-source platform to assemble custom customer self-service portals, order trackers, and intake forms.
 
-- **[UVdesk](https://github.com/uvdesk/community-skeleton)** [![GitHub Stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
+- **[UVdesk](https://github.com/uvdesk/community-skeleton)** [![GitHub_Stars](https://img.shields.io/github/stars/uvdesk/community-skeleton?style=social&color=white)](https://github.com/uvdesk/community-skeleton/stargazers)  
   Open-source Symfony-based helpdesk and multi-channel customer support portal tailored for SaaS and e-commerce with a built-in knowledge base.
 
-- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   Simple, self-hosted open-source wiki platform ideal for organizing customer manuals, FAQs, and troubleshooting guides into intuitive books and chapters.
 
-- **[Flarum](https://github.com/flarum/flarum)** [![GitHub Stars](https://img.shields.io/github/stars/flarum/flarum?style=social&color=white)](https://github.com/flarum/flarum/stargazers)  
+- **[Flarum](https://github.com/flarum/flarum)** [![GitHub_Stars](https://img.shields.io/github/stars/flarum/flarum?style=social&color=white)](https://github.com/flarum/flarum/stargazers)  
   Delightfully fast, mobile-first open-source discussion forum software ideal for building lightweight customer support communities and product feedback hubs.
 
-- **[Answer (Apache Answer)](https://github.com/apache/answer)** [![GitHub Stars](https://img.shields.io/github/stars/apache/answer?style=social&color=white)](https://github.com/apache/answer/stargazers)  
+- **[Answer (Apache Answer)](https://github.com/apache/answer)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/answer?style=social&color=white)](https://github.com/apache/answer/stargazers)  
   Apache open-source Q&A community platform (Stack Overflow alternative) built specifically for product teams to host searchable customer knowledge and Q&A portals.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Open-source experience management and in-app survey platform for collecting customer feedback, NPS, and CSAT scores directly inside self-service portals.
 
-- **[Lago](https://github.com/getlago/lago)** [![GitHub Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
+- **[Lago](https://github.com/getlago/lago)** [![GitHub_Stars](https://img.shields.io/github/stars/getlago/lago?style=social&color=white)](https://github.com/getlago/lago/stargazers)  
   Open-source metering and usage-based billing platform offering an embeddable Customer Portal where end-users view real-time usage, download invoices, and manage payment methods.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Popular open-source invoicing and client portal platform allowing customers to view quotes, approve proposals, track project tasks, and pay invoices online.
 
-- **[OneUptime](https://github.com/OneUptime/oneuptime)** [![GitHub Stars](https://img.shields.io/github/stars/OneUptime/oneuptime?style=social&color=white)](https://github.com/OneUptime/oneuptime/stargazers)  
+- **[OneUptime](https://github.com/OneUptime/oneuptime)** [![GitHub_Stars](https://img.shields.io/github/stars/OneUptime/oneuptime?style=social&color=white)](https://github.com/OneUptime/oneuptime/stargazers)  
   Complete open-source reliability and customer transparency suite providing branded public status pages, incident subscriptions, and uptime history for customers.
 
-- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Enterprise-grade open-source IT service management (ITSM) and customer service portal offering self-service request catalogs, knowledge bases, and asset tracking.
 
-- **[Zammad](https://github.com/zammad/zammad)** [![GitHub Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   Comprehensive open-source helpdesk and customer support system offering a clean customer ticket portal, integrated knowledge base, SLA management, and SSO.
 
-- **[Kill Bill (with Kaui Admin & Customer Portal APIs)](https://github.com/killbill/killbill)** [![GitHub Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (with Kaui Admin & Customer Portal APIs)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payments platform providing APIs and reference UIs for customer subscription management, plan changes, and invoice history.
 
-- **[Kener](https://github.com/rajnandan1/kener)** [![GitHub Stars](https://img.shields.io/github/stars/rajnandan1/kener?style=social&color=white)](https://github.com/rajnandan1/kener/stargazers)  
+- **[Kener](https://github.com/rajnandan1/kener)** [![GitHub_Stars](https://img.shields.io/github/stars/rajnandan1/kener?style=social&color=white)](https://github.com/rajnandan1/kener/stargazers)  
   Modern, lightweight open-source status page allowing customers to check real-time service health before opening tickets.
 
-- **[Freescout](https://github.com/freescout-helpdesk/freescout)** [![GitHub Stars](https://img.shields.io/github/stars/freescout-helpdesk/freescout?style=social&color=white)](https://github.com/freescout-helpdesk/freescout/stargazers)  
+- **[Freescout](https://github.com/freescout-helpdesk/freescout)** [![GitHub_Stars](https://img.shields.io/github/stars/freescout-helpdesk/freescout?style=social&color=white)](https://github.com/freescout-helpdesk/freescout/stargazers)  
   Lightweight, self-hosted open-source Help Scout and Zendesk alternative built on PHP/Laravel with modules for customer portals, knowledge bases, and live chat.
 
-- **[Fider](https://github.com/getfider/fider)** [![GitHub Stars](https://img.shields.io/github/stars/getfider/fider?style=social&color=white)](https://github.com/getfider/fider/stargazers)  
+- **[Fider](https://github.com/getfider/fider)** [![GitHub_Stars](https://img.shields.io/github/stars/getfider/fider?style=social&color=white)](https://github.com/getfider/fider/stargazers)  
   Clean, focused open-source feedback and feature-voting portal (Canny/UserVoice alternative) enabling customers to submit ideas, upvote features, and follow roadmap updates.
 
-- **[osTicket](https://github.com/osTicket/osTicket)** [![GitHub Stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
+- **[osTicket](https://github.com/osTicket/osTicket)** [![GitHub_Stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
   Battle-tested, widely deployed open-source support ticketing system featuring customizable customer web portals, custom forms, ticket filters, and auto-responders.
 
-- **[Frappe Helpdesk](https://github.com/frappe/helpdesk)** [![GitHub Stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+- **[Frappe Helpdesk](https://github.com/frappe/helpdesk)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
   Modern, open-source customer support and ticketing portal built on the Frappe Framework with a clean self-service customer view, SLAs, and knowledge base.
 
-- **[Peppermint](https://github.com/Peppermint-Lab/peppermint)** [![GitHub Stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
+- **[Peppermint](https://github.com/Peppermint-Lab/peppermint)** [![GitHub_Stars](https://img.shields.io/github/stars/Peppermint-Lab/peppermint?style=social&color=white)](https://github.com/Peppermint-Lab/peppermint/stargazers)  
   Modern, fast open-source ticket management and customer support portal built with TypeScript, Prisma, and Next.js for clean self-service issue tracking.
 
-- **[Astuto](https://github.com/astuto/astuto)** [![GitHub Stars](https://img.shields.io/github/stars/astuto/astuto?style=social&color=white)](https://github.com/astuto/astuto/stargazers)  
+- **[Astuto](https://github.com/astuto/astuto)** [![GitHub_Stars](https://img.shields.io/github/stars/astuto/astuto?style=social&color=white)](https://github.com/astuto/astuto/stargazers)  
   Lightweight, self-hosted open-source customer feedback and product roadmap tool for collecting user feature requests and tracking public status boards.
 
 **🧩 Frameworks for building custom systems**: Combine **Chatwoot** or **Zammad** (omnichannel support & ticket portal), **Lago** or **Invoice Ninja** (self-service subscription & invoice portal), **Docusaurus** or **Apache Answer** (searchable help center & Q&A community), **Fider** (customer feature voting & roadmap), and **OneUptime** or **Uptime Kuma** (public service status page) for a complete open-source Self-Service Customer Portal ecosystem.
@@ -160,3 +160,12 @@ Thank you for exploring **Awesome-Self-Service-Customer-Portal**! 🙏 If you fo
 - 📢 **Sharing** it with your team and community
 
 ☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Self-Service-Customer-Portal&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Self-Service-Customer-Portal_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Self-Service-Customer-Portal_growth.svg">
+  </picture>
+</a>
